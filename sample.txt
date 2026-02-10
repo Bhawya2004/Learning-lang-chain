@@ -1,0 +1,5 @@
+Binary search is an efficient algorithm for finding an element in a sorted array.
+It works by repeatedly dividing the search interval in half.
+If the target value is less than the middle element, search the left half.
+Otherwise, search the right half.
+The time complexity of binary search is O(log n).
